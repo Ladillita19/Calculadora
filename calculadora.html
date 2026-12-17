@@ -23,7 +23,7 @@
             background: linear-gradient(
                 135deg,
                 #6a0dad,
-                #a855f7,
+                #8200fc,
                 #facc15
             );
         }
@@ -51,9 +51,21 @@
             color: #24113d;
         }
 
-        .botones {
+        .Contenedor {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .operadores {
             display: grid;
-            grid-template-columns: repeat(4, 2fr);
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+        }
+
+        .numeros {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
             gap: 10px;
         }
 
@@ -110,17 +122,21 @@
 
         <input type="text" class="pantalla" id="pantalla" value="0" readonly>
 
-        <div class="botones">
+        <div class="Contenedor">
 
+            <div class="operadores">
             <button class="borrar" onclick="borrar()">C</button>
             <button id="botonOperacion" >÷</button>
             <button id="botonOperacion" >×</button>
             <button id="botonOperacion" >−</button>
+            <button class="igual" >=</button>
+            <button id="botonOperacion" >+</button>
+            </div>
 
+            <div class="numeros">
             <button id="numero" >7</button>
             <button id="numero" >8</button>
             <button id="numero" >9</button>
-            <button id="botonOperacion" >+</button>
 
             <button id="numero" >4</button>
             <button id="numero" >5</button>
@@ -129,11 +145,9 @@
             <button id="numero" >1</button>
             <button id="numero" >2</button>
             <button id="numero" >3</button>
-            <button class="igual" >=</button>
-
-            <button id="numero" onclick="agregarNumero('0')"
-                    style="grid-column: span 4;">0</button>
-
+            <button id="numero"
+                    style="grid-column: span 3;">0</button>
+                </div>
         </div>
 
     </div>
@@ -145,10 +159,12 @@
         let numero2 = 0; 
         let hayOperador = false; 
         let operador =""; 
-        let numeros = document.getElementById("numeros"); 
+        let numeros = document.getElementsByClassName("numeros")[0]; 
         
         numeros.addEventListener("click" , (e) => {
-            
+            array.forEach(element => {
+                
+            });
         })
 
 
